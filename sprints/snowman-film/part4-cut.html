@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cut the film | The Last Ornament</title><link rel="stylesheet" href="workshop.css"></head><body><header><div class="kicker">The Last Ornament · Blender film workshop</div><h1>Cut the film</h1><p class="page-goal"><b>What you’ll make:</b> a playable MP4 with five shots and sound.</p></header><nav class="nav partbar" aria-label="Parts"><a href="index.html">Start</a><a href="part1-basics-model.html">1 · Basics + model</a><a href="part2-animate-smile.html">2 · Animate + smile</a><a href="part3-yours-camera.html">3 · Yours + camera</a><a href="part4-cut.html" aria-current="page">4 · Cut</a></nav><main><section data-lesson-id="mm12-26-s07-d07" data-skill-ids="BL-KEY-01" data-outcome-codes="MM 2.4; MM 2.5" data-evidence-ids="" id="learn"><h2>Learn first</h2><p>A cut controls what viewers notice next.<br>Sound can make a small action feel important.<br>Watch <a href="The-Last-Ornament.mp4">the example</a> with sound, then muted.</p><ol><li>Write what the chime draws attention to.</li><li>Predict how an early chime changes the moment.</li></ol><p>Use your notebook.</p></section><section data-lesson-id="mm12-26-s07-d07" data-skill-ids="BL-RND-01" data-outcome-codes="MM 2.1; MM 2.5; MM 4.1" data-evidence-ids="" id="edit"><h2>Premiere recap: cut and export.</h2>
+<p>Unzip <a href="Snowman-Edit-Kit.zip" download>the edit kit</a>. Rename the <b>Snowman-Edit-Kit</b> folder to <b>media</b>.<br>The kit gives you shots 1–4 and sound. Shot 5 must be your own ending.</p>
+<h3>Render your ending (shot 5)</h3>
+<ol>
+<li>In Finder, make a folder <b>05-Mine</b> inside <b>media</b>.</li>
+<li>Open <b>My-Ornament-Film.blend</b> in Blender.</li>
+<li>Click <b>Output Properties</b> (printer icon). Under <b>Output</b>, click the folder icon. Double-click <b>media</b>, then <b>05-Mine</b>; click <b>Accept</b>.</li>
+<li>Keep <b>File Format PNG</b> and <b>Frame Rate 24 fps</b>.</li>
+<li>Set Timeline <b>Start 193</b> and <b>End 240</b>.</li>
+<li>Choose <b>Render › Render Animation</b>. Wait for 48 frames (about 5–10 minutes).</li>
+<li>Check <b>05-Mine</b> holds 48 numbered PNGs. Set <b>Start 1</b> again; save.</li>
+</ol>
+<ol class="edit-recap">
+<li>Choose <b>File › New › Project</b>; name <b>My-Ornament-Film</b>; locate beside <b>media</b>.<br>Click <b>Create</b>; choose <b>File › Save</b>.</li>
+<li>Import shots <b>01–04</b> and the <b>three WAVs</b> with <b>File › Import</b>.</li><li>Import <b>05-Mine</b>: select its first PNG; tick <b>Image Sequence</b>; click <b>Import</b>.</li><li>Use <b>05-Mine</b> as shot 5. Do not use the kit’s <b>05-Smile</b>.</li><li>Check the 05-Mine clip lasts 2 seconds (48 frames). If not, right-click it › <b>Modify › Interpret Footage</b>; set <b>24 fps</b>.</li>
+<li>Drag <b>01-Yard</b> to the empty Timeline; add the other shots end to end on <b>V1</b>.</li>
+<li>Place <b>Wind.wav</b> on <b>A1</b> and <b>Music.wav</b> on <b>A2</b>.</li>
+<li>Place <b>Ornament-Chime.wav</b> on <b>A3</b> at contact. Select an audio clip; press <b>G</b> for <b>Audio Gain</b>. Lower masking sound.</li>
+<li>Export through <b>File › Export › Media</b>: <b>H.264</b>, <b>Match Source – High bitrate</b> (or <b>Adaptive High Bitrate</b>), full range. Save <b>Last-Ornament-Firstname.mp4</b>.</li>
+</ol>
+<p><b>Choose the chime timing.</b> Contact is frame <b>119</b> (<b>00:00:04:22</b>) in the supplied 24 fps cut.<br>Try the chime six frames earlier. Compare both versions. Choose what fits your ending.</p>
+<p class="check"><b>Why:</b> The cut and chime help the action read.<br><b>Check:</b> Play the export outside Premiere. All five shots, sound and final hold remain.<br><b>Fix:</b> Check export range and audio gain, then listen again.</p>
+<figure><a href="shot-121.jpg"><img loading="lazy" src="shot-121.jpg" alt="The ornament meets the branch; align the chime with contact."></a><figcaption><b>It should look like this.</b> The ornament meets the branch; align the chime with contact.</figcaption></figure><details><summary>Read more: render all five of your own shots</summary><ol>
+<li>Create five folders: <b>01-Yard</b>, <b>02-Wake</b>, <b>03-Ornament</b>, <b>04-Glow</b>, <b>05-Mine</b> (reuse it).</li>
+
+
+<li>Click Blender’s <b>Output Properties</b> (printer icon); choose the first folder under <b>Output</b>.</li>
+
+<li>Keep <b>File Format PNG</b> and <b>Frame Rate 24 fps</b>.</li>
+
+<li>Keep <b>Resolution 1280 × 720</b> at <b>50%</b> for a first render.</li>
+
+<li>Set Timeline <b>Start 1</b> and <b>End 48</b>.</li>
+
+<li>Choose <b>Render › Render Animation</b>.</li>
+
+<li>Change both folder and range for every following shot.</li>
+
+<li>Use ranges <b>49–96</b>, <b>97–144</b>, <b>145–192</b>, and <b>193–240</b>.</li>
+
+<li>Check each folder contains <b>48</b> numbered PNGs.</li>
+
+<li>Restore <b>Start 1</b> and <b>End 240</b>.</li>
+
+
+<li>Save your Premiere project before importing these frames.</li>
+
+<li>Choose <b>File › Import</b>.</li>
+
+<li>Select only the first PNG in a shot folder.</li>
+
+<li>Expand <b>Options</b> if needed.</li>
+
+<li>Check <b>Image Sequence</b>.</li>
+
+<li>Click <b>Import</b>.</li>
+
+<li>Repeat for the other four folders.</li>
+
+<li>Right-click a wrongly timed sequence in the <b>Project</b> panel.</li>
+
+<li>Choose <b>Modify › Interpret Footage</b>.</li>
+
+<li>Set <b>Assume this frame rate</b> to <b>24 fps</b>.</li>
+
+</ol></details>
+</section>
+<section data-lesson-id="mm12-26-s07-d07" data-skill-ids="BL-KEY-01" data-outcome-codes="MM 2.1; MM 2.4; MM 2.5; MM 4.1; MM 4.3; CT 8.2; CT 8.3" data-evidence-ids="" id="final-check">
+<h2>Final check: Show it, change it, explain it</h2>
+<p><b>I can</b> change my ending's timing or framing and explain what the viewer notices.</p>
+<ol>
+<li>Open the Final Check Form for your course: <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsEXOYVJFHpmASoQzoxpQdAzAAM_WjCFpAsz-nfH_8Rmr_6A/viewform">MM12 Final Check</a> or <a href="https://docs.google.com/forms/d/e/1FAIpQLSebBs9ctiN9eACp5hFpI7gOoDiqjWYaJsDsB3JMAZc_3pxWbA/viewform">COMM11 Final Check</a>. It opens on the day of the check.</li>
+<li><b>Show it:</b> play your MP4. Answer the four Show it questions.</li>
+<li>Your teacher gives you a change card: A, B or C.</li>
+<li>In Blender, choose <b>File › Save As</b>. Name the copy <b>My-Ornament-Change.blend</b>.</li>
+<li><b>Change it:</b> make the card's change.<ul><li>Card A or B: right-click your expression's <b>Value › Clear Keyframes</b>; key your four frames again.</li><li>Card C: search the Outliner for <b>Camera Smile</b>; set <b>Focal Length 35</b>.</li></ul></li><li>Set Timeline <b>Start 193</b>. Press <b>Space</b> over the viewport to play your ending.</li>
+<li>You do not need to render again.</li>
+<li>Answer the Change it questions. Name the setting, frame and numbers.</li>
+<li><b>Explain it:</b> say what the viewer notices now, and why.</li>
+<li>Hand in <b>My-Ornament-Change.blend</b> in Classroom.</li>
+</ol>
+<p class="check"><b>CHECK:</b> Your answer names an exact setting and number, such as "Worried Value 1 now keyed at 204, was 214".<br>Explaining aloud instead? Type <b>aloud</b> in each long box and tick the last box.</p>
+</section><aside class="supports" aria-label="My supports"><b>My supports</b><div class="support-buttons"><button type="button" data-toggle="today" aria-pressed="false">Today</button><button type="button" data-toggle="glossary" aria-pressed="false">Words</button><button type="button" data-toggle="summary" aria-pressed="false">Summary</button><button type="button" data-toggle="audio" aria-pressed="false">Read aloud</button><button type="button" data-toggle="checklist" aria-pressed="false">Checklist</button><button type="button" data-toggle="worked" aria-pressed="false">Example</button><button type="button" data-toggle="frames" aria-pressed="false">Sentence frames</button><button type="button" data-toggle="stretch" aria-pressed="false">Stretch</button></div>
+<p data-support="today" hidden>Today: build a model, make a reaction, or cut your five shots.<br>Use the part links above.</p>
+
+
+<p data-support="summary" hidden>Hold a pose.<br>Make a change.<br>Give the audience time to read it.</p>
+
+
+<div data-support="audio" hidden><button id="read-aloud" type="button">Read the learning lines</button> <button id="stop-audio" type="button">Stop reading</button><p id="audio-status" role="status">Read-aloud uses your browser’s voice.</p>
+
+</div>
+<p data-support="checklist" hidden>Check: save the model.<br>Check: key the movement.<br>Check: test your own ending.<br>Check: reopen the export.</p>
+
+
+<p data-support="worked" hidden>A waving robot holds its arm down at frames 1 and 8.<br>Its arm rises by frame 20.<br>It holds there until frame 30.<br>The matching keys create two clear holds.</p>
+
+
+<p data-support="frames" hidden>“I chose __ so the audience notices __.”<br>“My partner read __, so I changed __.”</p>
+
+
+<p data-support="stretch" hidden>After your checks pass, compare a subtle ending with a stronger version.<br>Choose the one your viewer reads more clearly.</p>
+
+
+</aside><details data-support="glossary"><summary>Words to Know</summary><p><b>Mesh:</b> an object made from points, edges, and faces.<br><b>Keyframe:</b> a value saved at one frame.<br><b>Hold:</b> matching keys keep a pose still.<br><b>Shape key:</b> a stored mesh pose.<br><b>Basis:</b> the neutral pose.<br><b>Value:</b> pose blend; 0 is neutral, 1 is full.<br><b>Emission:</b> a material’s glow.<br><b>Focal length:</b> lens setting; higher values narrow the view.<br><b>Cut:</b> one shot replaces another.</p></details><p><a class="btn" href="index.html#submit">Hand in →</a></p></main><footer><a href="index.html#shots">Shot plan</a> · <a href="index.html#submit">Hand-in checklist</a></footer><script src="workshop.js"></script></body></html>
